@@ -1550,7 +1550,9 @@ function followHostRole(room, identity) {
     toast(t("host.becameHost"));
     return next;
   }
-  if (identity.role !== "host" && myPlayer && myPlayer !== identity.playerId) {
+  // this phone's player spot (host who plays along, or a player) follows
+  // the database: the spot it owns there
+  if (myPlayer && myPlayer !== identity.playerId) {
     const next = { ...identity, playerId: myPlayer };
     setIdentity(next);
     return next;

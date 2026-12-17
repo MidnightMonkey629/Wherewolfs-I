@@ -266,13 +266,13 @@ const SupabaseStore = (() => {
 
     async joinRoom(code, name) {
       const id = await rpc("pn_join", { p_code: code, p_name: name });
-      fetchRoom(code);
+      await fetchRoom(code); // so the first screen already lists us
       return id;
     },
 
     async claimPlayer(code, playerId) {
       const ok = await rpc("pn_claim_player", { p_code: code, p_player_id: playerId });
-      fetchRoom(code);
+      await fetchRoom(code);
       return ok;
     },
 
