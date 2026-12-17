@@ -311,7 +311,7 @@
         lastSubject = subject;
       } else {
         const used = new Set(deck.filter((d) => d.k === "p").map((d) => d.i));
-        const spare = range(baseList(room.settings).length).find((x) => !used.has(x));
+        const spare = shuffled(range(baseList(room.settings).length)).find((x) => !used.has(x));
         item = spare !== undefined ? { k: "p", i: spare } : item;
       }
     }
