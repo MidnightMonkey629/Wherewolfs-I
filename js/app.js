@@ -461,6 +461,7 @@ const TIMER_RIDERS = {
     '</svg>',
 };
 
+const expiredTimers = new Set();
 function renderTimerBar(container, startedAt, seconds, onExpire, rider) {
   if (!seconds || !startedAt) return;
   // A little figure riding a dashed cable/piste from left (just started)
@@ -488,7 +489,18 @@ function renderTimerBar(container, startedAt, seconds, onExpire, rider) {
       wrap.classList.remove("urgent");
       cabin.classList.add("arrived");
       container.appendChild(el("p", { class: "center-note" }, [t("common.timeUp")]));
-      if (onExpire) onExpire();
+      // run the time-up step once per timer (the same timer is drawn again
+      // on every redraw), and after this redraw has finished rather than in
+      // the middle of it
+      const key = startedAt + ":" + seconds;
+      if (onExpire && !expiredTimers.has(key)) {
+        expiredTimers.add(key);
+        setTimeout(() => {
+          // the screen was redrawn meanwhile: the fresh timer bar decides
+          if (!wrap.isConnected) return expiredTimers.delete(key);
+          onExpire();
+        }, 0);
+      }
     }
   }
   let handle = null;

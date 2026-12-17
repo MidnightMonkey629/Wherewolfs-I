@@ -233,8 +233,12 @@ const SupabaseStore = (() => {
   function local(code, fn) {
     const room = rooms[code];
     if (!room) return false;
-    const copy = JSON.parse(JSON.stringify(room));
+    const before = JSON.stringify(room);
+    const copy = JSON.parse(before);
     fn(copy);
+    // nothing changed (e.g. the same score again): no redraw, like the
+    // offline store - a redraw that writes the same thing can't loop
+    if (JSON.stringify(copy) === before) return true;
     rooms[code] = copy;
     queueMicrotask(() => notify(code));
     return true;
