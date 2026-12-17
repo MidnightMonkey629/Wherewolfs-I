@@ -1,0 +1,135 @@
+[
+  {
+    "id": "werewolf", "name": "Simple Werewolf", "team": "wolves", "max": 3, "weight": -6,
+    "short": "Each night, devour a villager with your pack.",
+    "ability": "Every night the Werewolves wake up together, recognise each other and silently agree on one victim to devour. During the day you pretend to be an ordinary villager.",
+    "wakes": "Every night, together with the other Werewolves.",
+    "win": "Win with the Werewolves when every remaining player is on the Werewolf side."
+  },
+  {
+    "id": "infected_father", "name": "Infected Father of the Wolves", "team": "wolves", "max": 1, "weight": -9,
+    "short": "Once per game, turn the pack's victim into a Werewolf.",
+    "ability": "You hunt with the pack. Once per game, after the Werewolves have picked their victim, you may infect that victim instead of letting them die. The infected player secretly becomes a Werewolf (they keep their own card and any power on it) and from now on wakes and hunts with the pack.",
+    "wakes": "Every night with the Werewolves, then on his own while his infection is unused.",
+    "win": "Win with the Werewolves."
+  },
+  {
+    "id": "big_bad_wolf", "name": "Big Bad Wolf", "team": "wolves", "max": 1, "weight": -8,
+    "short": "Takes a second victim each night while no wolf has died.",
+    "ability": "You hunt with the pack. As long as no Werewolf (including converted wolves) has been eliminated, you wake up a second time alone and devour an extra victim, who must not be a Werewolf. Once any wolf dies, you lose this power.",
+    "wakes": "Every night with the Werewolves, then alone while no wolf has died.",
+    "win": "Win with the Werewolves."
+  },
+  {
+    "id": "villager", "name": "Simple Villager", "team": "village", "max": 7, "weight": 1,
+    "short": "No power, just your wits and your vote.",
+    "ability": "You have no special power. Your weapons are observation, argument and your vote during the day. Don't underestimate yourself: villagers win most games by talking.",
+    "wakes": "Never.",
+    "win": "Win with the village when all Werewolves (and loners that threaten the village) are eliminated."
+  },
+  {
+    "id": "cupid", "name": "Cupid", "team": "village", "max": 1, "weight": -2,
+    "short": "On the first night, make two players fall in love.",
+    "ability": "On the first night you choose two players (you may choose yourself) who become Lovers. The Lovers secretly learn each other's identity. If one Lover dies, the other immediately dies of grief. Lovers may never vote against each other.",
+    "wakes": "First night only.",
+    "win": "Win with the village. If the Lovers are on different sides (a Werewolf and a non-Werewolf), the Lovers form their own team and win only if they are the last two players alive."
+  },
+  {
+    "id": "fortune_teller", "name": "Fortune Teller", "team": "village", "max": 1, "weight": 7,
+    "short": "Each night, secretly see one player's card.",
+    "ability": "Each night you point at a player and the moderator secretly shows you their card. Use this knowledge carefully: if the wolves work out who you are, you will be their next target.",
+    "wakes": "Every night.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "sister", "name": "Sister", "team": "village", "max": 2, "pair": true, "weight": 2,
+    "short": "You and your sister know you can trust each other.",
+    "ability": "The two Sisters wake up together on the first night and recognise each other, so each has one person she knows is innocent. With the experienced-player variant, the moderator wakes them again on some later nights so they can silently agree on a plan.",
+    "wakes": "First night (and occasional later nights in the variant).",
+    "win": "Win with the village."
+  },
+  {
+    "id": "little_girl", "name": "Little Girl", "team": "village", "max": 1, "weight": 4,
+    "short": "May peek while the Werewolves are awake, at a risk.",
+    "ability": "While the Werewolves are awake you may secretly half-open your eyes to spy on them. If the Werewolves catch you peeking, they may devour you instead of the victim they chose. You may never open your eyes fully or pretend to be asleep only.",
+    "wakes": "Never formally: she may spy during the Werewolves' turn.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "fox", "name": "Fox", "team": "village", "max": 1, "weight": 3,
+    "short": "Sniff out whether a wolf hides among three neighbours.",
+    "ability": "Each night you may point at a player. The moderator tells you whether at least one Werewolf is among that player and their two direct neighbours. If there is, you keep your power. If there is none, you lose your power for the rest of the game.",
+    "wakes": "Every night while the power is kept.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "knight", "name": "Knight with the Rusty Sword", "team": "village", "max": 1, "weight": 3,
+    "short": "If devoured, the first wolf to your left dies of tetanus.",
+    "ability": "If the Werewolves devour you, your rusty sword infects the first Werewolf seated to your left: that wolf dies of tetanus during the following night (the moderator announces it the morning after).",
+    "wakes": "Never.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "elder", "name": "Elder", "team": "village", "max": 1, "weight": 2,
+    "short": "Survives the first wolf attack, but don't let the village kill him.",
+    "ability": "The Elder survives the first Werewolf attack against him (he only dies the second time). But if the village itself kills him (by day vote, by the Witch's poison or by the Hunter's shot), all villagers lose their special powers for the rest of the game.",
+    "wakes": "Never.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "witch", "name": "Witch", "team": "village", "max": 1, "weight": 5,
+    "short": "One healing potion and one poison potion per game.",
+    "ability": "Each night the moderator shows you the Werewolves' victim. You own two potions, each usable once per game: the healing potion saves that victim (you may use it on yourself), the poison potion kills any player of your choice. You may use both potions in the same night.",
+    "wakes": "Every night while she still has a potion.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "bear_tamer", "name": "Bear Tamer", "team": "village", "max": 1, "weight": 3,
+    "short": "Your bear growls when a wolf sits next to you.",
+    "ability": "Each morning, if at least one of your two direct (living) neighbours is a Werewolf, the moderator growls to warn the whole village. If you are infected, the bear growls every morning.",
+    "wakes": "Never: the moderator growls (or not) at dawn.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "hunter", "name": "Hunter", "team": "village", "max": 1, "weight": 3,
+    "short": "When you die, you take someone down with you.",
+    "ability": "When you are eliminated, by any means, you immediately shoot one other player of your choice, who is also eliminated.",
+    "wakes": "Never: acts the moment he dies.",
+    "win": "Win with the village."
+  },
+  {
+    "id": "wild_child", "name": "Wild Child", "team": "ambiguous", "max": 1, "weight": -1,
+    "short": "Pick a role model. If they die, you become a Werewolf.",
+    "ability": "On the first night you choose a role model. As long as your role model is alive, you are a villager. If your role model is eliminated, you secretly become a Werewolf and from then on wake and hunt with the pack.",
+    "wakes": "First night; later with the Werewolves if transformed.",
+    "win": "Win with the village while the role model lives, with the Werewolves once the role model is dead."
+  },
+  {
+    "id": "wolf_hound", "name": "Wolf Hound", "team": "ambiguous", "max": 1, "weight": -2,
+    "short": "Choose on the first night: villager or Werewolf.",
+    "ability": "On the first night you secretly choose whether you are a Simple Villager or a Werewolf. The choice is final. If you choose the wolves, you wake and hunt with the pack from the first night on.",
+    "wakes": "First night (and every night with the pack if he chose the wolves).",
+    "win": "Win with the side you chose."
+  },
+  {
+    "id": "white_werewolf", "name": "White Werewolf", "team": "loner", "max": 1, "weight": -4,
+    "short": "Hunts with the pack, but secretly wants to be the last one standing.",
+    "ability": "You wake with the Werewolves and hunt with them; they believe you are one of them. Every other night (nights 2, 4, 6...) you wake up alone afterwards and may devour one Werewolf.",
+    "wakes": "Every night with the Werewolves, and alone on even nights.",
+    "win": "Win alone, only if you are the very last player alive."
+  },
+  {
+    "id": "piper", "name": "Piper", "team": "loner", "max": 1, "weight": -2,
+    "short": "Charm two players every night until everyone dances to your tune.",
+    "ability": "Each night you charm two players (never yourself). Then all charmed players wake up together for a moment to see who is charmed, without knowing who the Piper is. Charm is permanent. If the Piper is infected, he becomes a plain Werewolf and loses his power.",
+    "wakes": "Every night, followed by the charmed players.",
+    "win": "Win alone, as soon as every other player still alive is charmed."
+  },
+  {
+    "id": "angel", "name": "Angel", "team": "loner", "max": 1, "weight": 0,
+    "short": "Get yourself eliminated in the very first vote to win.",
+    "ability": "When the Angel is in play, the game starts with a day and a vote (Day 0) before the first night. If you are eliminated during that first day, you win alone and the game ends immediately. If you survive it, you become a Simple Villager for the rest of the game.",
+    "wakes": "Never.",
+    "win": "Win alone if eliminated on Day 0; otherwise win with the village."
+  }
+]

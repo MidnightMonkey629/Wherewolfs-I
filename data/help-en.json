@@ -1,0 +1,137 @@
+{
+  "finger": {
+    "goal": "Let the phone pick someone - for who pays, who goes first, or who makes the teams.",
+    "steps": [
+      "Everyone puts one finger on the screen of a single phone.",
+      "Keep your fingers still; after a moment the phone lights up the winner(s).",
+      "In Teams mode every finger gets a team colour instead."
+    ],
+    "points": "No points - it just picks.",
+    "players": "2+ players · a few seconds",
+    "tip": "Use the settings button to choose how many winners or teams."
+  },
+  "bomb": {
+    "goal": "A hidden timer for your own drinking or dice game. When the snowball explodes, everyone drinks.",
+    "steps": [
+      "Put the phone in the middle of the table and start the round.",
+      "Play any game you like while it ticks - nobody knows when it will go off.",
+      "When it explodes: cheers! Then pour a new one and start again."
+    ],
+    "points": "No points.",
+    "players": "Any group · as long as you like",
+    "tip": "Pick 60-180 seconds for a fast table, 60-300 for a slower one."
+  },
+  "quiz": {
+    "goal": "Answer multiple-choice questions faster and better than the rest.",
+    "steps": [
+      "A question appears on every phone.",
+      "Tap the answer you think is right before the time runs out.",
+      "After each question you see the right answer and the scoreboard."
+    ],
+    "points": "100 points per right answer. With the speed bonus on, faster right answers score more.",
+    "players": "2+ players · about 10 min",
+    "tip": "Safe is general knowledge; Medium and Spicy add surprising facts and statistics."
+  },
+  "weirdfact": {
+    "goal": "Write the funniest made-up answer to a strange question.",
+    "steps": [
+      "Everyone gets the same question and writes an answer.",
+      "All answers appear without names; vote for your favourite (not your own).",
+      "The reveal shows the votes and who wrote what."
+    ],
+    "points": "50 points per vote. Get every other player's vote for a sweep bonus.",
+    "players": "3+ players · about 15 min",
+    "tip": "Short and confident beats long and clever."
+  },
+  "draw": {
+    "goal": "Draw a word so others can guess it - or guess what someone else is drawing.",
+    "steps": [
+      "One player is the artist and picks one of a few words.",
+      "The artist draws on their phone; everyone sees the drawing live.",
+      "The others type guesses - the faster you get it, the more you score.",
+      "Then the next player draws."
+    ],
+    "points": "Faster right guesses score more. The artist scores for every player who guesses it.",
+    "players": "3+ players · about 2 min per artist",
+    "tip": "No letters or numbers in your drawing - that's cheating!"
+  },
+  "nhie": {
+    "goal": "Find out who has done what - honestly, because answers stay anonymous.",
+    "steps": [
+      "A statement appears: \"Never have I ever...\"",
+      "Tap \"I have\" or \"Never\" on your phone.",
+      "The reveal shows the percentage of the group - not who said what (unless the host turned that on)."
+    ],
+    "points": "No points - it's about the stories.",
+    "players": "3+ players · as long as you like",
+    "tip": "If you said \"I have\", be ready to tell the story."
+  },
+  "ttal": {
+    "goal": "Fool the group with a lie about yourself - and spot everyone else's lie.",
+    "steps": [
+      "One player is in the hot seat and writes two true facts and one lie about themselves.",
+      "Everyone else votes which statement is the lie.",
+      "The reveal shows the lie and who fell for it. Then it's the next player's turn."
+    ],
+    "points": "Spot the lie: 50 points. In the hot seat: 25 points for everyone you fooled.",
+    "players": "3+ players · about 2 min per player",
+    "tip": "The best lie is boring; the best truth sounds made up."
+  },
+  "madlibs": {
+    "goal": "Finish the sentence in the funniest way.",
+    "steps": [
+      "A sentence with a blank appears - sometimes it's about someone in the room.",
+      "Fill in the blank on your phone (not when the sentence is about you).",
+      "Vote for the funniest answer (not your own); the reveal shows who wrote what.",
+      "Duel mode: every sentence goes to two players, and the rest votes between the two answers. 3 rounds."
+    ],
+    "points": "50 points per vote, double in the middle of the game and triple at the end. Sweep bonus when everyone votes for you (not with 4 players in Duel mode).",
+    "players": "3+ players (Duel mode 4+, best with 5+) · about 15 min",
+    "tip": "Tap the emoji under an answer you love - everyone sees it fly by."
+  },
+  "spicynhie": {
+    "goal": "The spicier, faster version of Never Have I Ever.",
+    "steps": [
+      "A bold statement appears.",
+      "Tap \"I have\" or \"Never\" - quickly!",
+      "The reveal shows the group percentage, anonymous unless the host turned that off."
+    ],
+    "points": "No points - it's about the confessions.",
+    "players": "3+ players · as long as you like",
+    "tip": "What's said off-piste, stays off-piste."
+  },
+  "blame": {
+    "goal": "Point the pole at someone: pick a name and invent the reason.",
+    "steps": [
+      "A \"most likely to...\" sentence appears.",
+      "Write a name (anyone - in the room or not) and a made-up reason.",
+      "Vote for the funniest combination (not your own); the reveal shows who wrote what."
+    ],
+    "points": "50 points per vote, plus a sweep bonus when everyone votes for you.",
+    "players": "3+ players · about 15 min",
+    "tip": "The reason is where the laughs are - make it specific."
+  },
+  "werewolf": {
+    "goal": "Villagers find the werewolves; werewolves eat the village. Some roles play for themselves.",
+    "steps": [
+      "One player is the moderator and runs the game; everyone else gets a secret card on their phone.",
+      "At night the moderator wakes the roles one by one (werewolves choose a victim).",
+      "In the day everyone discusses and votes someone out.",
+      "The app checks who has won after every death."
+    ],
+    "points": "No points - your team wins or loses.",
+    "players": "7+ players plus a moderator · 30-60 min",
+    "tip": "Never show your card. Check the role guide if you're unsure what yours does."
+  },
+  "battleship": {
+    "goal": "Sink the other captain's fleet before they sink yours.",
+    "steps": [
+      "Two captains each place their ships on their own phone (or tap Random).",
+      "Take turns firing at a square on the other's grid.",
+      "Hit, miss or sunk shows straight away. The first to sink the whole fleet wins."
+    ],
+    "points": "No points - one winner.",
+    "players": "2 captains · about 10 min",
+    "tip": "Ships lie in straight lines - after a hit, try the squares next to it."
+  }
+}

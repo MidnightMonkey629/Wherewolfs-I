@@ -1,0 +1,3002 @@
+[
+  {
+    "q": "Which animated film follows a worried clownfish searching the ocean for his missing son?",
+    "options": [
+      "Finding Nemo",
+      "The Little Mermaid",
+      "Shark Tale",
+      "Moana"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the name of the thin, round flatbread, made from corn or wheat, that is a staple of Mexican cuisine?",
+    "options": [
+      "Tortilla",
+      "Pita",
+      "Naan",
+      "Lavash"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the longest river in the world?",
+    "options": [
+      "Amazon",
+      "Nile",
+      "Yangtze",
+      "Mississippi"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which instrument is typically used to measure temperature?",
+    "options": [
+      "Barometer",
+      "Thermometer",
+      "Hygrometer",
+      "Altimeter"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Greece?",
+    "options": [
+      "Thessaloniki",
+      "Athens",
+      "Sparta",
+      "Corinth"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who is credited with inventing the printing press with movable type in 15th-century Europe?",
+    "options": [
+      "Johannes Gutenberg",
+      "Leonardo da Vinci",
+      "William Caxton",
+      "Johann Faust"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which river carved out the Grand Canyon?",
+    "options": [
+      "Mississippi River",
+      "Rio Grande",
+      "Colorado River",
+      "Columbia River"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the capital of Finland?",
+    "options": [
+      "Turku",
+      "Helsinki",
+      "Tampere",
+      "Oulu"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many players from each team are on the court at once in basketball?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What do you call a group of fish swimming together?",
+    "options": [
+      "A pod",
+      "A school",
+      "A pack",
+      "A colony"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who is widely credited with inventing the telephone in 1876?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Guglielmo Marconi"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many letters are in the standard English alphabet?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In the NATO phonetic alphabet, which word represents the letter \"A\"?",
+    "options": [
+      "Alpha",
+      "Apple",
+      "Ace",
+      "Anchor"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the smallest bone in the human body, found deep inside the ear?",
+    "options": [
+      "The stapes",
+      "The patella",
+      "The radius",
+      "The tibia"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which blood type is often called the \"universal donor\" because it can be given to any patient?",
+    "options": [
+      "AB positive",
+      "A negative",
+      "O negative",
+      "B positive"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country has won more total Winter Olympic medals than any other nation in history?",
+    "options": [
+      "Germany",
+      "United States",
+      "Norway",
+      "Russia"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which classic thriller film features a great white shark terrorizing a New England beach town?",
+    "options": [
+      "Deep Blue Sea",
+      "Jaws",
+      "The Shallows",
+      "Open Water"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which country did the cultural movement known as the Renaissance begin?",
+    "options": [
+      "France",
+      "Italy",
+      "Spain",
+      "Germany"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sport is traditionally nicknamed \"America's pastime\"?",
+    "options": [
+      "American football",
+      "Basketball",
+      "Baseball",
+      "Ice hockey"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country sits on two continents, with land in both Europe and Asia?",
+    "options": [
+      "Egypt",
+      "Turkey",
+      "Morocco",
+      "Spain"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What term describes two words that sound identical but have different spellings and meanings, like \"flour\" and \"flower\"?",
+    "options": [
+      "Synonym",
+      "Antonym",
+      "Homophone",
+      "Metonym"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which Italian Renaissance artist painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Raphael",
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Donatello"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which company released the first iPhone in 2007?",
+    "options": [
+      "Samsung",
+      "Apple",
+      "Nokia",
+      "BlackBerry"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many strings does a standard guitar have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country is home to the kangaroo?",
+    "options": [
+      "South Africa",
+      "New Zealand",
+      "Australia",
+      "India"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Bagels are traditionally given their chewy texture by being briefly done to them before baking - what?",
+    "options": [
+      "Fried",
+      "Boiled",
+      "Steamed",
+      "Smoked"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the term for a single player scoring three goals in one soccer match called?",
+    "options": [
+      "Triple play",
+      "Hat-trick",
+      "Grand slam",
+      "Clean sweep"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which vitamin does the human body naturally produce when skin is exposed to sunlight?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the largest mammal in the world?",
+    "options": [
+      "Elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which world-famous museum in Paris houses the Mona Lisa?",
+    "options": [
+      "Musee d'Orsay",
+      "The Louvre",
+      "Centre Pompidou",
+      "Petit Palais"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the primary grain used to make traditional Indian naan bread?",
+    "options": [
+      "Rice flour",
+      "Wheat flour",
+      "Corn flour",
+      "Barley flour"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which thin sheet of dried seaweed is commonly used to wrap sushi rolls?",
+    "options": [
+      "Nori",
+      "Kombu",
+      "Wakame",
+      "Hijiki"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "How many planets make up our solar system?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Switzerland?",
+    "options": [
+      "Zurich",
+      "Geneva",
+      "Bern",
+      "Basel"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the boiling point of water in Celsius at sea level?",
+    "options": [
+      "90°C",
+      "100°C",
+      "110°C",
+      "120°C"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the tallest animal in the world?",
+    "options": [
+      "Elephant",
+      "Giraffe",
+      "Camel",
+      "Horse"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which plant, technically a type of grass, is among the fastest-growing plants and can tower over 30 meters tall?",
+    "options": [
+      "Bamboo",
+      "Sugarcane",
+      "Papyrus",
+      "Reed"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the name of the layer of gases surrounding Earth?",
+    "options": [
+      "Stratosphere",
+      "Atmosphere",
+      "Ionosphere",
+      "Troposphere"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the chemical symbol for the element potassium?",
+    "options": [
+      "Po",
+      "Pt",
+      "K",
+      "Ps"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which Italian musical term instructs performers to play very loudly?",
+    "options": [
+      "Piano",
+      "Forte",
+      "Adagio",
+      "Legato"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which nut paste is used to make the sweet treat marzipan?",
+    "options": [
+      "Walnuts",
+      "Almonds",
+      "Cashews",
+      "Pistachios"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the hardest natural substance on Earth?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Quartz"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which planet is unusual for spinning almost completely on its side, with its axis tilted about 98 degrees?",
+    "options": [
+      "Neptune",
+      "Saturn",
+      "Uranus",
+      "Mars"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the largest internal organ in the human body?",
+    "options": [
+      "The brain",
+      "The liver",
+      "The stomach",
+      "The kidney"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In alpine skiing, what is the fastest and most high-speed racing discipline called?",
+    "options": [
+      "Slalom",
+      "Giant slalom",
+      "Downhill",
+      "Super-G"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What do you call a shape with four equal sides and four right angles?",
+    "options": [
+      "Rectangle",
+      "Square",
+      "Rhombus",
+      "Trapezoid"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which queen of ancient Egypt is famously linked to both Julius Caesar and Mark Antony?",
+    "options": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Cleopatra",
+      "Ankhesenamun"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the maximum possible score in a single game of ten-pin bowling?",
+    "options": [
+      "200",
+      "250",
+      "300",
+      "350"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What do bees collect from flowers?",
+    "options": [
+      "Water",
+      "Pollen and nectar",
+      "Sap",
+      "Leaves"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In tennis scoring, what term is used for a score of zero?",
+    "options": [
+      "Nil",
+      "Love",
+      "Duck",
+      "Blank"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which mountain range is traditionally considered the border between Europe and Asia?",
+    "options": [
+      "The Alps",
+      "The Carpathians",
+      "The Ural Mountains",
+      "The Caucasus"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which US state is nicknamed the \"Sunshine State\"?",
+    "options": [
+      "California",
+      "Florida",
+      "Arizona",
+      "Hawaii"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the smallest planet in our solar system?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Pluto"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which vegetable is known for making people cry when cut?",
+    "options": [
+      "Carrot",
+      "Potato",
+      "Onion",
+      "Pepper"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the national sport of Japan?",
+    "options": [
+      "Judo",
+      "Karate",
+      "Sumo wrestling",
+      "Baseball"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the chemical formula for a single molecule of water?",
+    "options": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What do you call a word or phrase that reads the same forwards and backwards?",
+    "options": [
+      "Anagram",
+      "Palindrome",
+      "Acronym",
+      "Homonym"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the hottest planet in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many players are on a standard soccer team on the field?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which sport involves a pommel horse and rings?",
+    "options": [
+      "Diving",
+      "Gymnastics",
+      "Figure skating",
+      "Fencing"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What do you call a baby kangaroo?",
+    "options": [
+      "Cub",
+      "Joey",
+      "Kit",
+      "Pup"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which fruit is fermented to produce wine?",
+    "options": [
+      "Apples",
+      "Grapes",
+      "Plums",
+      "Cherries"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which empire built the Colosseum in its capital city?",
+    "options": [
+      "The Greek Empire",
+      "The Roman Empire",
+      "The Ottoman Empire",
+      "The Persian Empire"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which spice, derived from the crocus flower, is the most expensive by weight in the world?",
+    "options": [
+      "Vanilla",
+      "Saffron",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sport uses the terms \"birdie\" and \"eagle\"?",
+    "options": [
+      "Tennis",
+      "Golf",
+      "Bowling",
+      "Archery"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country is famous for inventing pizza?",
+    "options": [
+      "France",
+      "Greece",
+      "Italy",
+      "Spain"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the popular nickname for Beethoven's Symphony No. 9, famous for its choral finale?",
+    "options": [
+      "The \"Pastoral\" Symphony",
+      "The \"Choral\" Symphony",
+      "The \"Eroica\" Symphony",
+      "The \"Fate\" Symphony"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What gas do plants primarily absorb from the air?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the main ingredient in traditional Japanese miso soup, made by fermenting soybeans?",
+    "options": [
+      "Miso paste",
+      "Soy sauce",
+      "Rice vinegar",
+      "Tofu"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which fruit is known for keeping doctors away, according to a saying?",
+    "options": [
+      "Apple",
+      "Orange",
+      "Banana",
+      "Grape"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the main ingredient in traditional hummus?",
+    "options": [
+      "Lentils",
+      "Chickpeas",
+      "Black beans",
+      "Peas"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Karl Benz, credited with inventing the first practical automobile, was from which country?",
+    "options": [
+      "France",
+      "Germany",
+      "United Kingdom",
+      "United States"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who is credited with inventing the World Wide Web in 1989?",
+    "options": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Tim Berners-Lee",
+      "Vint Cerf"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Who is widely credited with inventing the first commercially practical incandescent light bulb?",
+    "options": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Michael Faraday",
+      "James Watt"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country has the most natural lakes?",
+    "options": [
+      "USA",
+      "Russia",
+      "Canada",
+      "Finland"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which war was fought between the Northern and Southern states of the United States in the 1860s?",
+    "options": [
+      "The Revolutionary War",
+      "The American Civil War",
+      "The War of 1812",
+      "The Mexican-American War"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which simple machine is essentially a sloped surface used to raise or lower a load?",
+    "options": [
+      "Lever",
+      "Pulley",
+      "Inclined plane",
+      "Wedge"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many pairs of chromosomes are found in a typical human cell?",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which animal is the king of the jungle, according to popular saying?",
+    "options": [
+      "Tiger",
+      "Lion",
+      "Elephant",
+      "Gorilla"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country is the origin of the Olympic Games?",
+    "options": [
+      "Italy",
+      "Greece",
+      "Egypt",
+      "Turkey"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the main language spoken in Austria?",
+    "options": [
+      "German",
+      "French",
+      "Italian",
+      "Dutch"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the capital of Italy?",
+    "options": [
+      "Milan",
+      "Naples",
+      "Rome",
+      "Venice"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which winter sport involves sliding down a track on a small sled, face up and feet first?",
+    "options": [
+      "Luge",
+      "Skeleton",
+      "Bobsled",
+      "Curling"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which country is famous for tulips and windmills?",
+    "options": [
+      "Belgium",
+      "Netherlands",
+      "Denmark",
+      "Germany"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which part of the plant conducts photosynthesis?",
+    "options": [
+      "Root",
+      "Stem",
+      "Leaf",
+      "Flower"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the capital of Spain?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Seville",
+      "Valencia"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which animal is the largest living land animal?",
+    "options": [
+      "Rhino",
+      "Elephant",
+      "Hippo",
+      "Giraffe"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of the young wizard at the center of J.K. Rowling's famous book series?",
+    "options": [
+      "Harry Potter",
+      "Percy Jackson",
+      "Eragon",
+      "Artemis Fowl"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the part of a cell often nicknamed its \"powerhouse\"?",
+    "options": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondria",
+      "Golgi apparatus"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In which year did humans first land on the Moon?",
+    "options": [
+      "1965",
+      "1967",
+      "1969",
+      "1971"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which sense organ is used for hearing?",
+    "options": [
+      "Eye",
+      "Nose",
+      "Ear",
+      "Tongue"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country is the only one in the world where wild lions and wild tigers both naturally live?",
+    "options": [
+      "Kenya",
+      "India",
+      "Thailand",
+      "South Africa"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which pop star is known for hit songs including \"Shake It Off\" and \"Love Story\"?",
+    "options": [
+      "Katy Perry",
+      "Taylor Swift",
+      "Ariana Grande",
+      "Selena Gomez"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Austria?",
+    "options": [
+      "Vienna",
+      "Salzburg",
+      "Innsbruck",
+      "Graz"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the capital of Norway?",
+    "options": [
+      "Bergen",
+      "Oslo",
+      "Stavanger",
+      "Trondheim"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which classical composer continued writing major symphonies even after losing his hearing completely?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Ludwig van Beethoven",
+      "Franz Joseph Haydn"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which sport is known as \"the beautiful game\"?",
+    "options": [
+      "Basketball",
+      "Tennis",
+      "Football/Soccer",
+      "Rugby"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Who served as the British Prime Minister for most of World War II?",
+    "options": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Winston Churchill",
+      "Anthony Eden"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What word describes an animal that is mainly active at night?",
+    "options": [
+      "Diurnal",
+      "Nocturnal",
+      "Crepuscular",
+      "Hibernal"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sea creature has three hearts and blue-colored blood?",
+    "options": [
+      "Squid",
+      "Octopus",
+      "Jellyfish",
+      "Starfish"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who is credited with inventing the first practical electric battery, known as the voltaic pile?",
+    "options": [
+      "Alessandro Volta",
+      "Andre-Marie Ampere",
+      "James Clerk Maxwell",
+      "Benjamin Franklin"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which 2003 fantasy film swept all eleven Academy Awards it was nominated for?",
+    "options": [
+      "The Fellowship of the Ring",
+      "The Two Towers",
+      "The Return of the King",
+      "The Hobbit"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which animal is known for changing its skin color?",
+    "options": [
+      "Chameleon",
+      "Iguana",
+      "Gecko",
+      "Frog"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the only country in the world that is also an entire continent?",
+    "options": [
+      "Greenland",
+      "Madagascar",
+      "Australia",
+      "New Zealand"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the main ingredient in traditional bread?",
+    "options": [
+      "Rice",
+      "Flour",
+      "Corn",
+      "Oats"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which egg-laying mammal, native to Australia, is one of the only venomous mammals in the world?",
+    "options": [
+      "Echidna",
+      "Platypus",
+      "Wombat",
+      "Quokka"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What do you call a group of wolves?",
+    "options": [
+      "Herd",
+      "Pack",
+      "Flock",
+      "School"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country invented the sport of skiing?",
+    "options": [
+      "Switzerland",
+      "Norway",
+      "Austria",
+      "Sweden"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which year did the Berlin Wall fall?",
+    "options": [
+      "1985",
+      "1987",
+      "1989",
+      "1991"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which insect is famous for being able to carry many times its own body weight?",
+    "options": [
+      "Ant",
+      "Housefly",
+      "Moth",
+      "Cricket"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Who wrote the American classic novel \"To Kill a Mockingbird\"?",
+    "options": [
+      "Harper Lee",
+      "Toni Morrison",
+      "Flannery O'Connor",
+      "Carson McCullers"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What do you call a baby deer?",
+    "options": [
+      "Kid",
+      "Fawn",
+      "Cub",
+      "Calf"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which flightless bird is the heaviest living bird species?",
+    "options": [
+      "Emu",
+      "Cassowary",
+      "Ostrich",
+      "Kiwi"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which fruit is known as the king of fruits in Southeast Asia?",
+    "options": [
+      "Mango",
+      "Durian",
+      "Papaya",
+      "Lychee"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who directed the original 1993 film \"Jurassic Park\"?",
+    "options": [
+      "James Cameron",
+      "George Lucas",
+      "Steven Spielberg",
+      "Ridley Scott"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which bird is known for its inability to fly but excellent swimming?",
+    "options": [
+      "Ostrich",
+      "Penguin",
+      "Emu",
+      "Kiwi"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the scientific study of fossils and ancient life called?",
+    "options": [
+      "Archaeology",
+      "Paleontology",
+      "Geology",
+      "Anthropology"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the main ingredient in traditional cheese?",
+    "options": [
+      "Water",
+      "Milk",
+      "Flour",
+      "Oil"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which planet is closest to the sun?",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mercury",
+      "Mars"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which actor played Jack Dawson in the 1997 film \"Titanic\"?",
+    "options": [
+      "Brad Pitt",
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Tom Cruise"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of New Zealand?",
+    "options": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Hamilton"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which narrow strait separates Europe from Africa at its closest point?",
+    "options": [
+      "Strait of Hormuz",
+      "Bosphorus Strait",
+      "Strait of Gibraltar",
+      "Strait of Dover"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which animal is known for its black and white stripes?",
+    "options": [
+      "Tiger",
+      "Zebra",
+      "Panda",
+      "Skunk"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Including the goaltender, how many players does each team have on the ice at once in ice hockey?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many continents are there on Earth?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which is the largest species of big cat in the world?",
+    "options": [
+      "Lion",
+      "Jaguar",
+      "Tiger",
+      "Leopard"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the currency used in Japan?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Ringgit"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the capital city of Portugal?",
+    "options": [
+      "Porto",
+      "Lisbon",
+      "Faro",
+      "Braga"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which scientist developed the theory of general relativity?",
+    "options": [
+      "Isaac Newton",
+      "Niels Bohr",
+      "Albert Einstein",
+      "Galileo Galilei"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the fastest land animal?",
+    "options": [
+      "Lion",
+      "Cheetah",
+      "Antelope",
+      "Horse"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many colors are in a rainbow?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the name of the galaxy that contains our solar system?",
+    "options": [
+      "Andromeda",
+      "The Milky Way",
+      "The Sombrero Galaxy",
+      "Triangulum"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which continent is the Sahara Desert located on?",
+    "options": [
+      "Asia",
+      "Africa",
+      "South America",
+      "Australia"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sport is played at Wimbledon?",
+    "options": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Rugby"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Not counting the extra point attempt, how many points is a touchdown worth in American football?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the capital of South Korea?",
+    "options": [
+      "Busan",
+      "Incheon",
+      "Seoul",
+      "Daegu"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which major social media platform was originally launched under the name \"TheFacebook\"?",
+    "options": [
+      "Instagram",
+      "Facebook",
+      "Twitter",
+      "MySpace"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the main language spoken in Brazil?",
+    "options": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "Italian"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which instrument has 88 keys?",
+    "options": [
+      "Guitar",
+      "Piano",
+      "Violin",
+      "Harp"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What literary term describes a 14-line poem, often written about love, such as those penned by Shakespeare?",
+    "options": [
+      "Haiku",
+      "Sonnet",
+      "Ode",
+      "Limerick"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which metal is liquid at room temperature?",
+    "options": [
+      "Iron",
+      "Mercury",
+      "Lead",
+      "Zinc"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the process by which green plants make their own food using sunlight called?",
+    "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Transpiration",
+      "Germination"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the chemical symbol for gold?",
+    "options": [
+      "Go",
+      "Gd",
+      "Au",
+      "Ag"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which fruit is known for having its seeds on the outside?",
+    "options": [
+      "Kiwi",
+      "Strawberry",
+      "Raspberry",
+      "Blackberry"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which is the only planet in our solar system known to support life?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Jupiter"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the official language of Mexico?",
+    "options": [
+      "Portuguese",
+      "Spanish",
+      "Italian",
+      "French"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which big cat is unable to roar, and instead communicates with purrs, chirps, and meow-like sounds?",
+    "options": [
+      "Leopard",
+      "Jaguar",
+      "Cheetah",
+      "Cougar"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which small bird is the only one able to fly backwards?",
+    "options": [
+      "Sparrow",
+      "Hummingbird",
+      "Swallow",
+      "Kingfisher"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which planet is best known for its spectacular system of rings?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Germany?",
+    "options": [
+      "Munich",
+      "Hamburg",
+      "Berlin",
+      "Frankfurt"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which planet is often called Earth's \"twin\" because it is similar in size and structure?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Neptune"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What was the name of the ship that carried the Pilgrims from England to America in 1620?",
+    "options": [
+      "The Mayflower",
+      "The Santa Maria",
+      "The Endeavour",
+      "The Golden Hind"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the tallest mountain in the world?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Kangchenjunga",
+      "Denali"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What was the name of the first artificial satellite ever launched into orbit, by the Soviet Union in 1957?",
+    "options": [
+      "Vostok 1",
+      "Sputnik",
+      "Explorer 1",
+      "Luna 1"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which year did the Wright brothers achieve the first powered, controlled airplane flight?",
+    "options": [
+      "1899",
+      "1903",
+      "1908",
+      "1912"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which animal is known for building dams?",
+    "options": [
+      "Otter",
+      "Beaver",
+      "Muskrat",
+      "Platypus"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of the world's highest uninterrupted waterfall, located in Venezuela?",
+    "options": [
+      "Iguazu Falls",
+      "Angel Falls",
+      "Victoria Falls",
+      "Niagara Falls"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Surprisingly, which country actually has more pyramids than Egypt?",
+    "options": [
+      "Sudan",
+      "Mexico",
+      "Peru",
+      "Libya"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which fictional detective is famous for living at the address 221B Baker Street?",
+    "options": [
+      "Hercule Poirot",
+      "Sherlock Holmes",
+      "Sam Spade",
+      "Philip Marlowe"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is a group of owls called?",
+    "options": [
+      "A parliament",
+      "A senate",
+      "A congress",
+      "A committee"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What was the common name for the severe global influenza pandemic of 1918?",
+    "options": [
+      "The Asian Flu",
+      "The Spanish Flu",
+      "The Swine Flu",
+      "The Hong Kong Flu"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which ancient Greek temple on the Acropolis is dedicated to the goddess Athena?",
+    "options": [
+      "The Erechtheion",
+      "The Parthenon",
+      "The Temple of Zeus",
+      "The Propylaea"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who wrote the classic novel \"Pride and Prejudice\"?",
+    "options": [
+      "Charlotte Bronte",
+      "Jane Austen",
+      "Emily Dickinson",
+      "Virginia Woolf"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country has the longest coastline of any nation on Earth?",
+    "options": [
+      "Russia",
+      "Indonesia",
+      "Canada",
+      "Australia"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In which decade did the first commercial microwave oven go on sale?",
+    "options": [
+      "1930s",
+      "1940s",
+      "1950s",
+      "1960s"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Argentina?",
+    "options": [
+      "Rio de Janeiro",
+      "Santiago",
+      "Buenos Aires",
+      "Montevideo"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which language is used as an official language in the greatest number of countries worldwide?",
+    "options": [
+      "French",
+      "Spanish",
+      "English",
+      "Arabic"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which treaty officially ended World War I in 1919?",
+    "options": [
+      "Treaty of Paris",
+      "Treaty of Versailles",
+      "Treaty of Vienna",
+      "Treaty of Ghent"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which ancient wonder of the world, located in Egypt, is the only one still largely standing today?",
+    "options": [
+      "The Hanging Gardens",
+      "The Great Pyramid of Giza",
+      "The Colossus of Rhodes",
+      "The Lighthouse of Alexandria"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the largest desert in the world?",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Antarctic Desert",
+      "Kalahari"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many interlocking rings appear on the official Olympic flag?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of the force that pulls objects toward Earth?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Momentum"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many official languages does Switzerland recognize at the national level?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which force, exerted mainly by the Moon, is primarily responsible for ocean tides on Earth?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Centrifugal force"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of NASA's rover that landed on Mars in 2021 to search for signs of ancient life?",
+    "options": [
+      "Curiosity",
+      "Opportunity",
+      "Perseverance",
+      "Spirit"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the small, dense region at the center of an atom called?",
+    "options": [
+      "Electron",
+      "Nucleus",
+      "Proton shell",
+      "Orbital"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In curling, what tool do players use to sweep the ice in front of a moving stone?",
+    "options": [
+      "A brush",
+      "A broom",
+      "A mop",
+      "A squeegee"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What figure of speech directly compares two different things using the words \"like\" or \"as\"?",
+    "options": [
+      "Metaphor",
+      "Simile",
+      "Hyperbole",
+      "Personification"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Sweden?",
+    "options": [
+      "Gothenburg",
+      "Malmo",
+      "Stockholm",
+      "Uppsala"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In which year did the French Revolution begin?",
+    "options": [
+      "1776",
+      "1789",
+      "1799",
+      "1804"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the primary gas used by humans to breathe?",
+    "options": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Helium"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "John Adams",
+      "George Washington",
+      "Benjamin Franklin"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which late singer is widely known as the \"King of Pop\"?",
+    "options": [
+      "Prince",
+      "Elvis Presley",
+      "Michael Jackson",
+      "James Brown"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country is the origin of sushi?",
+    "options": [
+      "China",
+      "Korea",
+      "Japan",
+      "Thailand"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which spice gives traditional curry powder its distinctive yellow color?",
+    "options": [
+      "Paprika",
+      "Turmeric",
+      "Saffron",
+      "Mustard seed"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which ancient civilization built the mountaintop city of Machu Picchu?",
+    "options": [
+      "The Aztecs",
+      "The Maya",
+      "The Incas",
+      "The Olmecs"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which bat-and-ball sport is central to the historic rivalry known as \"The Ashes\" between England and Australia?",
+    "options": [
+      "Baseball",
+      "Cricket",
+      "Rounders",
+      "Softball"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Saturn"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the primary color you get by mixing blue and yellow?",
+    "options": [
+      "Purple",
+      "Orange",
+      "Green",
+      "Brown"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In which sport would an athlete perform a \"slam dunk\"?",
+    "options": [
+      "Volleyball",
+      "Basketball",
+      "Handball",
+      "Netball"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which is the only mammal in the world capable of sustained, true flight?",
+    "options": [
+      "Flying squirrel",
+      "Sugar glider",
+      "Bat",
+      "Colugo"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many hours are in a full day?",
+    "options": [
+      "12",
+      "20",
+      "24",
+      "36"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Roughly how fast does light travel through empty space, in kilometers per second?",
+    "options": [
+      "30,000 km/s",
+      "300,000 km/s",
+      "3,000,000 km/s",
+      "3,000 km/s"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which long-necked animal has a kick so powerful it can seriously injure or even kill an attacking lion?",
+    "options": [
+      "Zebra",
+      "Giraffe",
+      "Wildebeest",
+      "Ostrich"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Ice hockey is Canada's official national winter sport - which other sport is its official national summer sport?",
+    "options": [
+      "Baseball",
+      "Lacrosse",
+      "Soccer",
+      "Rugby"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which country was the sport of table tennis invented during the Victorian era?",
+    "options": [
+      "China",
+      "Japan",
+      "England",
+      "Germany"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many chambers does the human heart have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which space agency ran the Apollo missions that landed astronauts on the Moon?",
+    "options": [
+      "ESA",
+      "Roscosmos",
+      "NASA",
+      "JAXA"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the fastest marine animal?",
+    "options": [
+      "Dolphin",
+      "Sailfish",
+      "Shark",
+      "Tuna"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sport uses the terms \"strike,\" \"spare,\" and \"gutter\"?",
+    "options": [
+      "Cricket",
+      "Bowling",
+      "Curling",
+      "Darts"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which desert in South America is considered the driest place on Earth?",
+    "options": [
+      "Patagonian Desert",
+      "Atacama Desert",
+      "Sechura Desert",
+      "Monte Desert"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which animal is known as the \"ship of the desert\"?",
+    "options": [
+      "Horse",
+      "Camel",
+      "Donkey",
+      "Llama"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which bird is considered the fastest animal on Earth, reaching speeds over 300 km/h during a hunting dive?",
+    "options": [
+      "Golden eagle",
+      "Peregrine falcon",
+      "Albatross",
+      "Swift"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which American city is nicknamed \"The Big Apple\"?",
+    "options": [
+      "Chicago",
+      "Los Angeles",
+      "New York City",
+      "Boston"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the main language spoken in Switzerland besides German?",
+    "options": [
+      "French",
+      "Dutch",
+      "Danish",
+      "Polish"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the common nickname for the Grammy Awards ceremony?",
+    "options": [
+      "\"Hollywood's Biggest Night\"",
+      "\"Music's Biggest Night\"",
+      "\"The Night of Stars\"",
+      "\"The Golden Record\""
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which year did the famous ocean liner Titanic sink on its maiden voyage?",
+    "options": [
+      "1905",
+      "1912",
+      "1918",
+      "1923"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which organ pumps blood through the human body?",
+    "options": [
+      "Lungs",
+      "Liver",
+      "Heart",
+      "Kidney"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which artist is famous for painting \"The Starry Night\"?",
+    "options": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Paul Cezanne",
+      "Henri Matisse"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital city of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "In which winter sliding sport do athletes race down an icy track lying face-down and headfirst?",
+    "options": [
+      "Luge",
+      "Bobsled",
+      "Skeleton",
+      "Curling"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which type of rock forms when molten lava or magma cools and hardens?",
+    "options": [
+      "Sedimentary rock",
+      "Metamorphic rock",
+      "Igneous rock",
+      "Mineral rock"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which Winter Olympic event combines cross-country skiing with rifle shooting?",
+    "options": [
+      "Nordic combined",
+      "Biathlon",
+      "Alpine combined",
+      "Ski jumping"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which season comes after winter?",
+    "options": [
+      "Summer",
+      "Autumn",
+      "Spring",
+      "Fall"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many holes are played in one standard round of golf?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is a group of lions called?",
+    "options": [
+      "A pack",
+      "A pride",
+      "A herd",
+      "A troop"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Approximately what percentage of Earth's atmosphere is made up of oxygen?",
+    "options": [
+      "About 10%",
+      "About 21%",
+      "About 40%",
+      "About 60%"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sea creature is famous for being able to regrow an entire lost arm?",
+    "options": [
+      "Starfish",
+      "Crab",
+      "Lobster",
+      "Clam"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is a \"shooting star\" actually caused by?",
+    "options": [
+      "A falling satellite",
+      "A tiny meteor burning up in the atmosphere",
+      "Lightning in the upper atmosphere",
+      "A distant exploding star"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which British queen ruled for over 63 years during an era now named after her?",
+    "options": [
+      "Queen Elizabeth I",
+      "Queen Victoria",
+      "Queen Anne",
+      "Queen Mary"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country is famous for the Great Wall?",
+    "options": [
+      "Japan",
+      "China",
+      "Korea",
+      "Mongolia"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which gas makes up most of Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which scientist is best known for formulating the laws of motion and universal gravitation?",
+    "options": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Robert Hooke"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the capital of Iceland?",
+    "options": [
+      "Oslo",
+      "Reykjavik",
+      "Bergen",
+      "Akureyri"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Egypt?",
+    "options": [
+      "Alexandria",
+      "Cairo",
+      "Giza",
+      "Luxor"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which fuzzy Australian marsupial has fingerprints that are nearly indistinguishable from a human's?",
+    "options": [
+      "Wombat",
+      "Koala",
+      "Tasmanian devil",
+      "Quokka"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which sport do competitors fence with a \"foil,\" an \"epee,\" or a \"sabre\"?",
+    "options": [
+      "Fencing",
+      "Archery",
+      "Javelin",
+      "Pentathlon"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the tallest type of tree?",
+    "options": [
+      "Oak",
+      "Redwood",
+      "Pine",
+      "Maple"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the capital of Kenya?",
+    "options": [
+      "Mombasa",
+      "Nairobi",
+      "Kisumu",
+      "Arusha"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the freezing point of water in Celsius?",
+    "options": [
+      "0°C",
+      "10°C",
+      "-10°C",
+      "32°C"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which region is credited with first cultivating and using cacao, the key ingredient in chocolate?",
+    "options": [
+      "West Africa",
+      "Mesoamerica",
+      "Southeast Asia",
+      "The Caribbean"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many members made up the original lineup of the Beatles?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which African country has three capital cities — Pretoria, Cape Town, and Bloemfontein?",
+    "options": [
+      "Kenya",
+      "South Africa",
+      "Nigeria",
+      "Egypt"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which Caribbean island nation is considered the birthplace of reggae music?",
+    "options": [
+      "Trinidad and Tobago",
+      "Jamaica",
+      "Barbados",
+      "Cuba"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What was the name of the first mammal ever successfully cloned, a sheep born in 1996?",
+    "options": [
+      "Molly",
+      "Dolly",
+      "Daisy",
+      "Wendy"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which ocean is the smallest in the world by area?",
+    "options": [
+      "Indian Ocean",
+      "Southern Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which studio created \"Toy Story,\" the first feature film made entirely with computer animation?",
+    "options": [
+      "DreamWorks",
+      "Pixar",
+      "Illumination",
+      "Blue Sky Studios"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the chemical symbol for the element sodium?",
+    "options": [
+      "So",
+      "Sd",
+      "Na",
+      "Su"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What do you call a baby cat?",
+    "options": [
+      "Cub",
+      "Kitten",
+      "Puppy",
+      "Joey"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country is known for the maple leaf on its flag?",
+    "options": [
+      "USA",
+      "Canada",
+      "Sweden",
+      "Finland"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who wrote the dystopian novel \"1984\"?",
+    "options": [
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "George Orwell",
+      "H.G. Wells"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What reddish compound, a form of rust, gives the surface of Mars its distinctive color?",
+    "options": [
+      "Sulfur dioxide",
+      "Iron oxide",
+      "Copper oxide",
+      "Carbon monoxide"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which Marvel superhero is associated with the line \"With great power comes great responsibility\"?",
+    "options": [
+      "Iron Man",
+      "Spider-Man",
+      "Captain America",
+      "Daredevil"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What do you call small pockets of pasta traditionally filled with cheese or meat?",
+    "options": [
+      "Gnocchi",
+      "Tortellini",
+      "Ravioli",
+      "Orecchiette"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which mountain is the highest peak in Africa?",
+    "options": [
+      "Mount Kenya",
+      "Mount Kilimanjaro",
+      "Table Mountain",
+      "Atlas Peak"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country's outline is famously shaped like a boot?",
+    "options": [
+      "Greece",
+      "Italy",
+      "Portugal",
+      "Croatia"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What musical term describes a group of singers performing together with no instrumental accompaniment?",
+    "options": [
+      "A cappella",
+      "Falsetto",
+      "Unison",
+      "Acoustic"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What is the capital of Vietnam?",
+    "options": [
+      "Ho Chi Minh City",
+      "Da Nang",
+      "Hue",
+      "Hanoi"
+    ],
+    "correct": 3
+  },
+  {
+    "q": "Roughly how long does it take Earth to complete one full orbit around the Sun?",
+    "options": [
+      "30 days",
+      "100 days",
+      "365 days",
+      "500 days"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which fictional Belgian detective, created by Agatha Christie, is famous for his waxed mustache and sharp intellect?",
+    "options": [
+      "Hercule Poirot",
+      "Inspector Clouseau",
+      "Jacques Clouseau",
+      "Maigret"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What do astronomers call the dramatic explosion that occurs at the end of a massive star's life?",
+    "options": [
+      "Supernova",
+      "Black hole",
+      "Solar flare",
+      "Big Bang"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which 1990s sitcom was famously set around a coffee shop called Central Perk?",
+    "options": [
+      "Seinfeld",
+      "Frasier",
+      "Friends",
+      "Cheers"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which season is associated with falling leaves?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What do you call a baby horse?",
+    "options": [
+      "Kid",
+      "Foal",
+      "Calf",
+      "Cub"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sport uses a shuttlecock?",
+    "options": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Table tennis"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many bones are in the skeleton of a fully grown adult human?",
+    "options": [
+      "186",
+      "206",
+      "226",
+      "246"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which bird is often associated with delivering babies in folklore?",
+    "options": [
+      "Crane",
+      "Stork",
+      "Heron",
+      "Swan"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the largest planet in our solar system?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Jupiter",
+      "Uranus"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Although it's strongly associated with France today, the croissant is widely believed to have originated in which country?",
+    "options": [
+      "Austria",
+      "Switzerland",
+      "Belgium",
+      "Germany"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which language has the most native speakers of any language in the world?",
+    "options": [
+      "English",
+      "Spanish",
+      "Mandarin Chinese",
+      "Hindi"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country was the first in the world to grant women the national right to vote, in 1893?",
+    "options": [
+      "Finland",
+      "Australia",
+      "New Zealand",
+      "Norway"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which long-running British science fiction show centers on a time-traveling hero known only as \"the Doctor\"?",
+    "options": [
+      "Red Dwarf",
+      "Doctor Who",
+      "Torchwood",
+      "Blake's 7"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which European country is made up of over 260,000 islands, more than any other nation on Earth?",
+    "options": [
+      "Greece",
+      "Norway",
+      "Sweden",
+      "Croatia"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is the capital of Thailand?",
+    "options": [
+      "Bangkok",
+      "Phuket",
+      "Chiang Mai",
+      "Pattaya"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "What do astronomers call a massive collection of stars, gas, and dust held together by gravity?",
+    "options": [
+      "Nebula",
+      "Galaxy",
+      "Constellation",
+      "Cluster"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which European country has the most active volcanoes relative to its size?",
+    "options": [
+      "Italy",
+      "Iceland",
+      "Greece",
+      "Portugal"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which Norwegian artist painted the iconic work \"The Scream\"?",
+    "options": [
+      "Edvard Munch",
+      "Carl Larsson",
+      "Anders Zorn",
+      "Akseli Gallen-Kallela"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "In \"The Wizard of Oz,\" what color are Dorothy's famous magical shoes?",
+    "options": [
+      "Silver",
+      "Ruby red",
+      "Golden",
+      "Emerald green"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the smallest US state by land area?",
+    "options": [
+      "Delaware",
+      "Rhode Island",
+      "Connecticut",
+      "Vermont"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What does the abbreviation \"WWW\" stand for?",
+    "options": [
+      "World Wide Web",
+      "World Wireless Web",
+      "Worldwide Web Wire",
+      "Web World Wide"
+    ],
+    "correct": 0
+  },
+  {
+    "q": "Which Spanish artist co-founded the Cubist art movement in the early 20th century?",
+    "options": [
+      "Salvador Dali",
+      "Joan Miro",
+      "Pablo Picasso",
+      "Diego Velazquez"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which fruit is the star ingredient of the classic French dessert Tarte Tatin?",
+    "options": [
+      "Pear",
+      "Apple",
+      "Peach",
+      "Plum"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which sea is so salty that swimmers can easily float on its surface?",
+    "options": [
+      "Red Sea",
+      "Caspian Sea",
+      "Dead Sea",
+      "Black Sea"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which sleepy marsupial can sleep for up to 20 hours a day?",
+    "options": [
+      "Wombat",
+      "Koala",
+      "Sloth",
+      "Possum"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the main ingredient in guacamole?",
+    "options": [
+      "Tomato",
+      "Avocado",
+      "Onion",
+      "Lime"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country gave the Statue of Liberty to the USA?",
+    "options": [
+      "England",
+      "France",
+      "Spain",
+      "Netherlands"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which ocean is the largest on Earth?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "correct": 3
+  },
+  {
+    "q": "What is the smallest country in the world?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Vatican City",
+      "Liechtenstein"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which element has the atomic number 1 and is the lightest element in the universe?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Lithium",
+      "Carbon"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country consumes the most coffee per capita?",
+    "options": [
+      "Brazil",
+      "Finland",
+      "Italy",
+      "USA"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the largest island in the world (not counting continent-sized Australia)?",
+    "options": [
+      "Borneo",
+      "Madagascar",
+      "Greenland",
+      "Baffin Island"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which explorer is traditionally credited with reaching the Americas in 1492?",
+    "options": [
+      "Ferdinand Magellan",
+      "Christopher Columbus",
+      "Vasco da Gama",
+      "Amerigo Vespucci"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of the fictional African kingdom featured in the Marvel film \"Black Panther\"?",
+    "options": [
+      "Zamunda",
+      "Wakanda",
+      "Genosha",
+      "Latveria"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country hosted the first modern Winter Olympics?",
+    "options": [
+      "Switzerland",
+      "Norway",
+      "France",
+      "Austria"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which two basic ingredients are whisked together, along with seasoning, to make traditional mayonnaise?",
+    "options": [
+      "Milk and butter",
+      "Egg yolk and oil",
+      "Flour and water",
+      "Cream and vinegar"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which tall-necked animal has a tongue long enough to clean its own ears, measuring around 45-50 centimeters?",
+    "options": [
+      "Anteater",
+      "Giraffe",
+      "Okapi",
+      "Llama"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "How many legs does a spider have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which country has won the most FIFA World Cup titles in men's soccer?",
+    "options": [
+      "Germany",
+      "Argentina",
+      "Brazil",
+      "Italy"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which country is famous for the Eiffel Tower?",
+    "options": [
+      "Italy",
+      "Spain",
+      "France",
+      "Germany"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which desert is the largest hot desert in the world?",
+    "options": [
+      "Gobi Desert",
+      "Kalahari Desert",
+      "Sahara Desert",
+      "Arabian Desert"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "What is a group of crows traditionally called?",
+    "options": [
+      "A flock",
+      "A murder",
+      "A council",
+      "A gaggle"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What musical term describes a piece written for a solo instrument accompanied by a full orchestra?",
+    "options": [
+      "Sonata",
+      "Concerto",
+      "Symphony",
+      "Overture"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Which Disney animated film features a cheerful talking snowman named Olaf?",
+    "options": [
+      "Tangled",
+      "Moana",
+      "Frozen",
+      "Encanto"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "How many players from each team are on the court at once in a standard volleyball match?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name of Earth's only natural satellite?",
+    "options": [
+      "Mars",
+      "The Moon",
+      "Titan",
+      "Europa"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "In which year did World War II come to an end?",
+    "options": [
+      "1943",
+      "1944",
+      "1945",
+      "1946"
+    ],
+    "correct": 2
+  },
+  {
+    "q": "Which shape has three sides?",
+    "options": [
+      "Square",
+      "Triangle",
+      "Pentagon",
+      "Hexagon"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "Who wrote \"The Hobbit\" and \"The Lord of the Rings\" trilogy?",
+    "options": [
+      "C.S. Lewis",
+      "J.R.R. Tolkien",
+      "George R.R. Martin",
+      "Terry Pratchett"
+    ],
+    "correct": 1
+  },
+  {
+    "q": "What is the name for a young dog?",
+    "options": [
+      "Kit",
+      "Pup",
+      "Puppy",
+      "Cub"
+    ],
+    "correct": 2
+  }
+]
