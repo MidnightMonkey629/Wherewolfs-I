@@ -127,8 +127,9 @@ const SupabaseStore = (() => {
     while (queue.length) {
       const job = queue[0];
       try {
-        await rpc(job.name, job.args);
+        const out = await rpc(job.name, job.args);
         queue.shift();
+        if (job.resolve) job.resolve(out);
       } catch (e) {
         reportError(e);
         // a refused write (rights, missing room) won't get better: drop it
@@ -137,6 +138,7 @@ const SupabaseStore = (() => {
         const refused = e && e.code && /^(42501|P0002|22023|28000|23)/.test(e.code);
         if (refused) {
           queue.shift();
+          if (job.reject) job.reject(e);
         } else {
           await new Promise((r) => setTimeout(r, 1500));
           continue;
@@ -207,9 +209,10 @@ const SupabaseStore = (() => {
     const ping = () => scheduleFetch(code);
     f.channel = client
       .channel("room-" + code)
-      .on("postgres_changes", { event: "*", schema: "public", table: "rooms", filter: "code=eq." + code }, ping)
+      // the ping row only says "something changed"; the room itself comes
+      // from pn_get_room, which hides other players' secret cards and fleets
+      .on("postgres_changes", { event: "*", schema: "public", table: "room_pings", filter: "code=eq." + code }, ping)
       .on("postgres_changes", { event: "*", schema: "public", table: "players", filter: "room_code=eq." + code }, ping)
-      .on("postgres_changes", { event: "*", schema: "public", table: "responses", filter: "room_code=eq." + code }, ping)
       .subscribe((status) => {
         if (status === "SUBSCRIBED") ping();
       });
@@ -302,6 +305,15 @@ const SupabaseStore = (() => {
         rooms[code] = null;
       }
       return rooms[code];
+    },
+
+    // a server action whose outcome only the server can work out (e.g. a
+    // Battleship shot); waits behind our own queued writes, then refreshes
+    call(code, name, args) {
+      return new Promise((resolve, reject) => {
+        queue.push({ code, name, args, resolve, reject });
+        pump();
+      });
     },
 
     patchRoom(code, patch) {

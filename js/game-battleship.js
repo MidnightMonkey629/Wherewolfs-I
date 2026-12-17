@@ -63,13 +63,13 @@
   }
   function shipCells(fleet) {
     const m = {};
-    (fleet ? fleet.ships : []).forEach((s) => s.cells.forEach((c) => (m[c] = s.id)));
+    ((fleet && fleet.ships) || []).forEach((s) => s.cells.forEach((c) => (m[c] = s.id)));
     return m;
   }
   // ships of `fleet` that are fully hit by `shots`
   function sunkShips(fleet, shots) {
     const hit = new Set(shots.filter((s) => s.hit).map((s) => s.cell));
-    return (fleet ? fleet.ships : []).filter((s) => s.cells.every((c) => hit.has(c))).map((s) => s.id);
+    return ((fleet && fleet.ships) || []).filter((s) => s.cells.every((c) => hit.has(c))).map((s) => s.id);
   }
 
   // ---------- placement ----------
@@ -139,17 +139,16 @@
   // what a captain knows about the enemy board
   function targetInfo(room, shooter) {
     const r = room.round;
-    const enemy = other(r, shooter);
-    const fleet = fleetOf(room, enemy);
+    // only the shots are used: online the enemy fleet stays on the server
     const shots = shotsBy(r, shooter);
-    const sunk = new Set(sunkShips(fleet, shots));
-    const cells = shipCells(fleet);
+    const sunkCells = new Set();
+    shots.forEach((s) => (s.sunkCells || []).forEach((c) => sunkCells.add(c)));
     const byCell = {};
     shots.forEach((s) => (byCell[s.cell] = s));
     return (idx) => {
       const s = byCell[idx];
       if (!s) return { cls: "" };
-      if (s.hit && sunk.has(cells[idx])) return { cls: "sunk", label: T("sunkLabel", "sunk") };
+      if (s.hit && sunkCells.has(idx)) return { cls: "sunk", label: T("sunkLabel", "sunk") };
       return s.hit ? { cls: "hit", label: T("hitLabel", "hit") } : { cls: "miss", label: T("missLabel", "miss") };
     };
   }
@@ -172,8 +171,7 @@
 
   function fleetStatus(room, owner) {
     const r = room.round;
-    const fleet = fleetOf(room, owner);
-    const sunk = new Set(sunkShips(fleet, shotsBy(r, other(r, owner))));
+    const sunk = new Set(shotsBy(r, other(r, owner)).filter((s) => s.sunk).map((s) => s.sunk));
     return el(
       "div",
       { class: "bs-fleet" },
@@ -196,11 +194,29 @@
   }
 
   // ---------- actions ----------
+  let firing = false;
   function fire(code, shooter, idx) {
     const room = Store.getRoom(code);
     const r = room.round;
     if (r.phase !== "battle" || r.turn !== shooter) return;
     if (shotsBy(r, shooter).some((s) => s.cell === idx)) return;
+    if (Store.isRemote) {
+      // online only the server knows the enemy fleet: it decides hit or miss
+      if (firing) return;
+      firing = true;
+      Store.call(code, "pn_bs_fire", { p_code: code, p_cell: idx }).then(
+        (shot) => {
+          firing = false;
+          if (shot && shot.hit && navigator.vibrate) {
+            try {
+              navigator.vibrate(60);
+            } catch (e) {}
+          }
+        },
+        () => (firing = false)
+      );
+      return;
+    }
     const enemy = other(r, shooter);
     const fleet = fleetOf(room, enemy);
     const cells = shipCells(fleet);
@@ -210,7 +226,10 @@
     const sunkBefore = new Set(sunkShips(fleet, shotsBy(r, shooter)));
     const sunkNow = sunkShips(fleet, log.filter((s) => s.by === shooter));
     const newlySunk = sunkNow.find((id) => !sunkBefore.has(id));
-    if (newlySunk) shot.sunk = newlySunk;
+    if (newlySunk) {
+      shot.sunk = newlySunk;
+      shot.sunkCells = fleet.ships.find((x) => x.id === newlySunk).cells.slice();
+    }
     const won = sunkNow.length === fleet.ships.length;
     Store.patchRoom(code, {
       round: {

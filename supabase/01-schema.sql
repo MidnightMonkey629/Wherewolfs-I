@@ -3,6 +3,7 @@
 -- Paste this whole file into Supabase > SQL Editor > New query > Run.
 -- Safe to run again: it only creates what is missing and replaces the
 -- functions with their latest version.
+-- If you ever run this file again, run 02-secrets.sql right after it.
 --
 -- How it works
 --  * Every phone signs in anonymously (no e-mail, no password) and so

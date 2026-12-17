@@ -849,9 +849,19 @@
     }
     if (mine !== undefined) {
       title(T("act.p.done", "Done. Close your eyes."));
-      if (role === "fortune_teller" && mine) done(fmt(T("act.p.seerResult", "{name} is the {role}."), { name: nm(mine), role: ROLE[r.assignments[mine]].name }));
-      if (role === "fox" && mine)
-        done(foxFindsWolf(r, mine, dead) ? T("act.p.foxYes", "YES: there is a Werewolf among them. You keep your power.") : T("act.p.foxNo", "NO: no Werewolf among them. You lose your power."));
+      // online the phone only gets the card once the server has seen the choice
+      if (role === "fortune_teller" && mine) {
+        const seen = ROLE[r.assignments[mine]];
+        if (seen) done(fmt(T("act.p.seerResult", "{name} is the {role}."), { name: nm(mine), role: seen.name }));
+        else note(T("act.p.revealing", "Turning the card over…"));
+      }
+      if (role === "fox" && mine) {
+        // the moderator's phone knows every card and works out the answer
+        const fr = r.foxResult;
+        if (fr && fr.night === r.cycle.number && fr.pid === mine)
+          done(fr.yes ? T("act.p.foxYes", "YES: there is a Werewolf among them. You keep your power.") : T("act.p.foxNo", "NO: no Werewolf among them. You lose your power."));
+        else note(T("act.p.foxWait", "The moderator's phone is checking…"));
+      }
       return card;
     }
     if (role === "fortune_teller") {
@@ -1338,10 +1348,30 @@
     return box;
   }
 
+  // The Fox's phone can't see the other cards, so the moderator's phone
+  // (which sees them all) answers his question once.
+  function publishFoxResult(room, dead) {
+    const r = room.round;
+    if (r.phase === "over" || r.cycle.kind !== "night") return;
+    const fox = holderOf(r, "fox");
+    const target = fox && actions(room, "fox")[fox];
+    if (!target || typeof target !== "string") return;
+    const fr = r.foxResult;
+    if (fr && fr.night === r.cycle.number && fr.pid === target) return;
+    const yes = foxFindsWolf(r, target, dead);
+    setTimeout(() => {
+      const now = Store.getRoom(room.code);
+      const cur = now && now.round && now.round.foxResult;
+      if (cur && cur.night === r.cycle.number && cur.pid === target) return;
+      patchRound(room.code, { foxResult: { night: r.cycle.number, pid: target, yes } });
+    }, 0);
+  }
+
   function renderModerator(container, room) {
     const r = room.round;
     const code = room.code;
     const dead = deadMap(room);
+    publishFoxResult(room, dead);
     const win = r.phase === "over" ? r.winner : computeWinner(room);
 
     if (r.phase === "over") {
