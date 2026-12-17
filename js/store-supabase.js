@@ -81,8 +81,13 @@ const SupabaseStore = (() => {
     return true;
   }
 
+  // "?debug=1" in the address: log what the store does
+  const DEBUG = /[?&]debug=1/.test(location.search);
+  const dlog = (...a) => DEBUG && console.log("[store]", ...a);
+
   // ---------- helpers ----------
   function notify(code) {
+    dlog("notify", code, rooms[code] && rooms[code].phase, rooms[code] && rooms[code].round && rooms[code].round.phase);
     const set = listeners[code];
     if (!set) return;
     const room = rooms[code] || null;
@@ -116,6 +121,7 @@ const SupabaseStore = (() => {
   }
 
   async function pump() {
+    dlog("pump", queue.map((j) => j.name).join(","));
     if (sending) return;
     sending = true;
     while (queue.length) {
@@ -148,6 +154,7 @@ const SupabaseStore = (() => {
   }
 
   async function fetchRoom(code) {
+    dlog("fetch", code, "queue", queue.length);
     if (queue.some((j) => j.code === code)) return; // fetched again once own writes are in
     try {
       const snap = await rpc("pn_get_room", { p_code: code });

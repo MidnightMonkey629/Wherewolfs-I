@@ -1443,7 +1443,20 @@ window.addEventListener("pisteNight:storage-full", () => {
   setTimeout(() => toast.remove(), 6000);
 });
 
+// guard against redraw loops: log (with where it came from) when the
+// screen is redrawn more than 40 times in a second
+let renderBurst = { n: 0, at: 0 };
+function noteRender(kind) {
+  const now = performance.now();
+  if (now - renderBurst.at > 1000) renderBurst = { n: 0, at: now };
+  renderBurst.n++;
+  if (/[?&]debug=1/.test(location.search)) console.log("[render]", kind, renderBurst.n);
+  if (renderBurst.n === 40) console.warn("[Piste Night] redraw loop?", kind, new Error().stack);
+  return renderBurst.n < 200;
+}
+
 function render() {
+  if (!noteRender("render")) return;
   if (unsubscribe) {
     unsubscribe();
     unsubscribe = null;
@@ -1465,6 +1478,7 @@ function render() {
   }
 
   const draw = (room, force) => {
+    if (!noteRender("draw")) return;
     if (room) {
       floatReactions(room);
       buzzOnNewStep(room, identity);
