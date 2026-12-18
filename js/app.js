@@ -1467,6 +1467,9 @@ function noteRender(kind) {
   return renderBurst.n < 200;
 }
 
+const STALE_ROOM_MS = 60 * 60 * 1000;
+let staleChecked = false;
+
 function render() {
   if (!noteRender("render")) return;
   if (unsubscribe) {
@@ -1477,6 +1480,8 @@ function render() {
   const params = new URLSearchParams(location.search);
   const autojoinCode = params.get("autojoin");
   let identity = getIdentity();
+  // only a room remembered from before this page opened is checked for age
+  if (staleChecked === false) staleChecked = identity ? "pending" : true;
 
   pendingRoom = null;
   if (!identity && autojoinCode) {
@@ -1491,6 +1496,17 @@ function render() {
 
   const draw = (room, force) => {
     if (!noteRender("draw")) return;
+    // Opening the app brings you back to the room you were in, but not to
+    // one where nothing has happened for an hour (e.g. yesterday's game)
+    if (room && staleChecked === "pending" && Store.isRemote) {
+      staleChecked = true;
+      const last = Store.lastActivity(identity.code);
+      if (last && Date.now() - last > STALE_ROOM_MS) {
+        clearIdentity();
+        renderLanding();
+        return;
+      }
+    }
     if (room) {
       floatReactions(room);
       buzzOnNewStep(room, identity);

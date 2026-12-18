@@ -164,7 +164,7 @@ const SupabaseStore = (() => {
       if (!snap) {
         rooms[code] = null;
       } else {
-        meta[code] = { hostUid: snap.hostUid, hostSeenAt: snap.hostSeenAt, version: snap.version };
+        meta[code] = { hostUid: snap.hostUid, hostSeenAt: snap.hostSeenAt, updatedAt: snap.updatedAt, version: snap.version };
         const next = cleanRoom(snap);
         if (JSON.stringify(next) === JSON.stringify(rooms[code])) return;
         rooms[code] = next;
@@ -264,6 +264,12 @@ const SupabaseStore = (() => {
     hostUid(code) {
       return (meta[code] && meta[code].hostUid) || null;
     },
+    // when anything last happened in the room: a move, or the host's screen
+    // checking in (every few seconds while it is open)
+    lastActivity(code) {
+      const m = meta[code];
+      return m ? Math.max(m.updatedAt || 0, m.hostSeenAt || 0) : 0;
+    },
     isHost(code) {
       return !!uid && this.hostUid(code) === uid;
     },
@@ -299,7 +305,7 @@ const SupabaseStore = (() => {
     async loadRoom(code) {
       const snap = await rpc("pn_get_room", { p_code: code });
       if (snap) {
-        meta[code] = { hostUid: snap.hostUid, hostSeenAt: snap.hostSeenAt, version: snap.version };
+        meta[code] = { hostUid: snap.hostUid, hostSeenAt: snap.hostSeenAt, updatedAt: snap.updatedAt, version: snap.version };
         rooms[code] = cleanRoom(snap);
       } else {
         rooms[code] = null;
