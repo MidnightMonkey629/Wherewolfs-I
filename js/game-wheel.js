@@ -211,11 +211,20 @@
       ctx.save();
       ctx.rotate((angle * Math.PI) / 180);
       const seg = (Math.PI * 2) / n;
+      // the same text always gets the same colour (Truth blue, Dare red...)
+      const distinct = [];
+      items.forEach((it) => !distinct.includes(it) && distinct.push(it));
+      const byLabel = distinct.length < n;
       for (let i = 0; i < n; i++) {
         // slice i starts at the top (-90deg) and runs clockwise
         const a0 = -Math.PI / 2 + i * seg;
-        let color = COLORS[i % COLORS.length];
-        if (i === n - 1 && n > 1 && (n - 1) % COLORS.length === 0) color = COLORS[2]; // never two equal neighbours
+        let color;
+        if (byLabel) {
+          color = COLORS[distinct.indexOf(items[i]) % COLORS.length];
+        } else {
+          color = COLORS[i % COLORS.length];
+          if (i === n - 1 && n > 1 && (n - 1) % COLORS.length === 0) color = COLORS[2]; // never two equal neighbours
+        }
         ctx.beginPath();
         ctx.moveTo(0, 0);
         ctx.arc(0, 0, rr, a0, a0 + seg);
@@ -501,7 +510,11 @@
         ...(busy ? { disabled: "" } : {}),
         onclick: () => {
           loadTd();
-          setRound(code, { items: [S("truth", "Truth"), S("dare", "Dare")], mode: "td" });
+          // 10 slices, Truth and Dare taking turns: still 50/50, but it
+          // looks and feels more like a real wheel than two halves
+          const td = [];
+          for (let k = 0; k < 5; k++) td.push(S("truth", "Truth"), S("dare", "Dare"));
+          setRound(code, { items: td, mode: "td" });
           helpers.rerender();
         },
       }, [S("truthOrDare", "Truth or Dare")]),
