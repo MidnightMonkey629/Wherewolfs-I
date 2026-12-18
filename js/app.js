@@ -712,7 +712,7 @@ function resultsCard(room) {
 // The menu is split into categories (see GAME_CATEGORIES); within a
 // category the games keep this order.
 const GAME_CATEGORIES = [
-  { id: "quick", games: ["finger", "bomb"] },
+  { id: "quick", games: ["finger", "wheel", "bomb"] },
   { id: "quiz", games: ["quiz", "weirdfact", "draw"] },
   { id: "social", games: ["nhie", "ttal", "madlibs"] },
   { id: "spicy", games: ["spicynhie", "blame"] },
@@ -838,6 +838,7 @@ function markerSvg(color) {
     moon: '<svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="9" fill="#ffffff" opacity="0.9"/><circle cx="15.5" cy="9" r="8" fill="#241c3d"/></svg>',
     navy: '<svg viewBox="0 0 24 24"><path d="M12 3v15M8 7h8M5 13a7 7 0 0 0 14 0M5 13l-2 2M19 13l2 2" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9"/><circle cx="12" cy="4" r="1.6" fill="#ffffff"/></svg>',
     pink: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/><circle cx="12" cy="12" r="4" fill="#ffffff" opacity="0.9"/></svg>',
+    gold: '<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="9" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/><path d="M12 13 L12 4 M12 13 L19.8 17.5 M12 13 L4.2 17.5" stroke="#ffffff" stroke-width="2" opacity="0.9"/><path d="M9.5 1.5 L14.5 1.5 L12 5 Z" fill="#ffffff"/></svg>',
     wine: '<svg viewBox="0 0 24 24"><rect x="10" y="4" width="4" height="10" rx="2" fill="#ffffff" opacity="0.9"/><circle cx="12" cy="18" r="2.2" fill="#ffffff" opacity="0.9"/></svg>',
   };
   const wrap = document.createElement("div");

@@ -641,6 +641,37 @@
         "submarine": "Submarine",
         "destroyer": "Destroyer"
       }
+    },
+    "wheel": {
+      "title": "Spin the Wheel",
+      "subtitle": "Fill it, spin it, no arguing",
+      "difficulty": "Green run",
+      "history": "Last spins",
+      "onWheel": "On the wheel ({n})",
+      "remove": "Remove",
+      "empty": "Nothing on the wheel yet.",
+      "addPlaceholder": "Add something…",
+      "add": "Add",
+      "full": "The wheel is full ({n} max).",
+      "playerNames": "Player names",
+      "truthOrDare": "Truth or Dare",
+      "clear": "Clear",
+      "truth": "Truth",
+      "dare": "Dare",
+      "tdPrompts": "Also give a question or dare",
+      "tier": {
+        "safe": "Safe",
+        "medium": "Medium",
+        "spicy": "Spicy"
+      },
+      "tdHint": "No repeats until every question or dare of this level has been used.",
+      "tdSimpleHint": "Just Truth or Dare: the group makes up the question or the dare.",
+      "spin": "Spin!",
+      "spinning": "Spinning…",
+      "swipeHint": "Or swipe across the wheel: the harder you swipe, the longer it turns.",
+      "needTwo": "Put at least 2 things on the wheel.",
+      "waitSpin": "Waiting for the host to spin…",
+      "waitFill": "The host is filling the wheel…"
     }
   },
   "hostBar": {

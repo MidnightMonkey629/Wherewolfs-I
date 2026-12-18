@@ -10,6 +10,17 @@
     "players": "2+ players · a few seconds",
     "tip": "Use the settings button to choose how many winners or teams."
   },
+  "wheel": {
+    "goal": "A fair wheel for anything: who buys the next round, who goes first, or Truth or Dare.",
+    "steps": [
+      "The host fills the wheel on their phone: type things in, tap Player names, or pick Truth or Dare.",
+      "The host spins: tap Spin! or swipe across the wheel.",
+      "The wheel turns on every phone at the same time and stops on the same slice everywhere."
+    ],
+    "points": "No points.",
+    "players": "Any group · as long as you like",
+    "tip": "Want something to come up more often? Put it on the wheel twice. Every slice has exactly the same chance, and the result is drawn before the wheel starts turning."
+  },
   "bomb": {
     "goal": "A hidden timer for your own drinking or dice game. When the snowball explodes, everyone drinks.",
     "steps": [

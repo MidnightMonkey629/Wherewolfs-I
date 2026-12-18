@@ -1675,3 +1675,37 @@ button.bs-chip { cursor: pointer; font-size: 0.85rem; padding: 0.4rem 0.75rem; }
   background: var(--night-2); border: 1px solid var(--night-3); color: var(--snow);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45); font-size: 0.9rem; text-align: center;
 }
+
+/* ---------- Spin the Wheel ---------- */
+.plank.color-gold { background: linear-gradient(135deg, #c98a24, #8a5c14); }
+.wheel-stage { display: flex; justify-content: center; padding: 0.5rem 0 1rem; }
+.wheel-box { position: relative; width: min(100%, 440px); aspect-ratio: 1 / 1; margin: 0 auto; }
+.wheel-box.can-spin { touch-action: none; cursor: grab; }
+.wheel-canvas { display: block; width: 100%; height: 100%; border-radius: 50%; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.wheel-pointer {
+  position: absolute; top: -6px; left: 50%; transform: translateX(-50%);
+  width: 0; height: 0; border-left: 15px solid transparent; border-right: 15px solid transparent;
+  border-top: 28px solid var(--snow); filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.45)); z-index: 1;
+}
+.wheel-result { text-align: center; margin-bottom: 0.75rem; }
+.wheel-result-label { font-size: 1.9rem; font-weight: 800; color: var(--lift-gold); line-height: 1.15; overflow-wrap: anywhere; }
+.wheel-result-prompt { margin: 0.6rem 0 0; font-size: 1.15rem; line-height: 1.4; }
+.wheel-spin { margin-bottom: 0.25rem; }
+.wheel-editor { margin-top: 1rem; }
+.wheel-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.wheel-chip {
+  display: inline-flex; align-items: center; gap: 0.35rem; max-width: 100%;
+  padding: 0.3rem 0.4rem 0.3rem 0.7rem; border-radius: 999px; background: rgba(243, 246, 248, 0.1);
+  overflow-wrap: anywhere;
+}
+.wheel-chip-x {
+  border: 0; background: rgba(243, 246, 248, 0.15); color: var(--snow); border-radius: 50%;
+  width: 1.6rem; height: 1.6rem; min-width: 1.6rem; font-size: 0.8rem; cursor: pointer;
+}
+.wheel-add { display: flex; gap: 0.5rem; }
+.wheel-add input { flex: 1; min-width: 0; }
+.wheel-quick, .wheel-tiers { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.wheel-td { padding-top: 0.5rem; border-top: 1px solid rgba(243, 246, 248, 0.12); }
+.wheel-history ol { margin: 0.4rem 0 0; padding-left: 1.3rem; }
+.wheel-history li { margin: 0.2rem 0; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .wheel-canvas { box-shadow: none; } }
