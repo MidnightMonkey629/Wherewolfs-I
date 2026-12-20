@@ -1013,7 +1013,26 @@ function renderHostPlayerActive(room, playerId) {
       },
     }, [t("common.endGame")]),
   ]));
+  fitAboveBar(shell, bar);
   armAutoAdvance(room, engine, chip);
+}
+
+// The host bar grows with what it holds (who still has to answer, extra
+// buttons), so the page gets exactly as much room at the bottom: the last
+// answer on the page can always be scrolled up above the bar.
+let barObserver = null;
+function fitAboveBar(shell, bar) {
+  if (barObserver) barObserver.disconnect();
+  const fit = () => {
+    if (!bar.isConnected) return;
+    shell.style.paddingBottom = Math.ceil(bar.getBoundingClientRect().height + 24) + "px";
+  };
+  fit();
+  requestAnimationFrame(fit);
+  if (window.ResizeObserver) {
+    barObserver = new ResizeObserver(fit);
+    barObserver.observe(bar);
+  }
 }
 
 // ---------- Auto-advance ----------
