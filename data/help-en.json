@@ -199,5 +199,49 @@
     "points": "No points. The last one standing wins.",
     "players": "1 or more · one phone",
     "tip": "Playing alone? See how long a sequence you can remember."
+  },
+  "maexle": {
+    "goal": "The classic dice bluffing game: claim a throw that beats the last one, true or not.",
+    "steps": [
+      "Roll the dice. Only you peek under the cup.",
+      "Claim a throw that beats the one before (or bluff) and pass the phone on.",
+      "The next player believes you and rolls to beat it, or lifts the cup. Caught bluffing, or wrongly calling someone a liar: you lose."
+    ],
+    "points": "No points. Low to high: 31, 32, 41 … 65, then pairs 11 to 66, then Mäxle (2+1). A real Mäxle that someone checked: double penalty.",
+    "players": "2 or more · one phone",
+    "tip": "Keep your poker face when you pass the phone on."
+  },
+  "forehead": {
+    "goal": "Guess the word on the phone on your forehead, while the group explains it.",
+    "steps": [
+      "Pick a category. Hold the phone upright against your forehead, screen facing the group.",
+      "The group explains the word without saying it. Nod the phone down when you got it, tilt up to pass. They can also tap the buttons.",
+      "60 seconds per player. After everyone has had a go, the lowest score loses."
+    ],
+    "points": "One point per word you guessed.",
+    "players": "2 or more · one phone",
+    "tip": "The Act it out category: the group may only use gestures."
+  },
+  "tugofwar": {
+    "goal": "Tap faster than your opponent and pull the rope over your line.",
+    "steps": [
+      "Put the phone flat between two players. Each one gets the half closest to them.",
+      "After 3-2-1, tap your own half as fast as you can.",
+      "Every tap pulls the knot towards you. Over your line? You win."
+    ],
+    "points": "No points. The loser drinks, takes a shot or does a forfeit.",
+    "players": "2 at a time · one phone",
+    "tip": "Use as many fingers as you like."
+  },
+  "steady": {
+    "goal": "Hold the phone so still that the ball stays inside the circle.",
+    "steps": [
+      "Hold the phone flat in one hand and tap Start.",
+      "Keep the ball in the circle. The circle shrinks and the wind gets stronger.",
+      "When everyone has had a go, the shortest time loses."
+    ],
+    "points": "Your time in seconds.",
+    "players": "1 or more · one phone",
+    "tip": "On an iPhone, tap Allow when the phone asks about motion: the game needs the motion sensor."
   }
 }

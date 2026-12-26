@@ -698,6 +698,26 @@
       "title": "Avalanche Memory",
       "subtitle": "Remember the colours, one more every turn",
       "difficulty": "Red run"
+    },
+    "maexle": {
+      "title": "Mäxle",
+      "subtitle": "Roll, claim, bluff: believe it or lift the cup",
+      "difficulty": "Red run"
+    },
+    "forehead": {
+      "title": "Forehead",
+      "subtitle": "Phone on your head, the group explains",
+      "difficulty": "Blue run"
+    },
+    "tugofwar": {
+      "title": "Tug of War",
+      "subtitle": "Tap like mad, pull the rope your way",
+      "difficulty": "Green run"
+    },
+    "steady": {
+      "title": "Steady Hand",
+      "subtitle": "Keep the ball in the circle",
+      "difficulty": "Red run"
     }
   },
   "hostBar": {

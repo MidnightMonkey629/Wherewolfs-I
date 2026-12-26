@@ -290,7 +290,31 @@
     } catch (e) {}
   }
 
+  // iPhone asks once for the motion sensor; call this from a tap
+  function motionPermission() {
+    const req = (window.DeviceOrientationEvent && DeviceOrientationEvent.requestPermission) || null;
+    if (!("DeviceOrientationEvent" in window)) return Promise.resolve(false);
+    if (!req) return Promise.resolve(true);
+    return req.call(DeviceOrientationEvent).then((r) => r === "granted").catch(() => false);
+  }
+
+  // big two-player arena: top half upside down for the player across the table
+  function duelHalves(names, onDown) {
+    return [0, 1].map((side) => {
+      const h = el("div", { class: "qd-half side-" + side, role: "button", "aria-label": names[side] }, [
+        el("div", { class: "qd-name" }, [names[side]]),
+        el("div", { class: "qd-label" }, [""]),
+      ]);
+      h.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        onDown(side, h);
+      });
+      return h;
+    });
+  }
+
   window.BarKit = {
+    motionPermission, duelHalves,
     S, K, fmt, randInt, shuffle, forfeit, players, penaltyMode, penaltyLine, penaltyVerb, penaltyCard,
     choiceRow, setupRules, stage, dropStage, bottomBar, renderElsewhere, deck, cardFace, cardBack, beep, buzz, audio,
   };
