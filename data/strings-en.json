@@ -32,7 +32,8 @@
       "social": "Get to know each other",
       "spicy": "Spicy & daring",
       "strategy": "Strategy & bluff",
-      "other": "More games"
+      "other": "More games",
+      "bar": "Bar games (one phone)"
     },
     "playHereHint": "Play on this phone: you keep the host buttons in a bar at the bottom.",
     "playHere": "Play here",
@@ -672,6 +673,31 @@
       "needTwo": "Put at least 2 things on the wheel.",
       "waitSpin": "Waiting for the host to spin…",
       "waitFill": "The host is filling the wheel…"
+    },
+    "kings": {
+      "title": "Kings Cup",
+      "subtitle": "Draw a card, follow the rule",
+      "difficulty": "Red run"
+    },
+    "higherlower": {
+      "title": "Higher or Lower",
+      "subtitle": "Guess the next card, keep the streak alive",
+      "difficulty": "Blue run"
+    },
+    "quickdraw": {
+      "title": "Quick Draw",
+      "subtitle": "Wait for green, tap first",
+      "difficulty": "Green run"
+    },
+    "perfectten": {
+      "title": "Perfect Ten",
+      "subtitle": "Stop the clock at exactly 10 seconds",
+      "difficulty": "Blue run"
+    },
+    "memory": {
+      "title": "Avalanche Memory",
+      "subtitle": "Remember the colours, one more every turn",
+      "difficulty": "Red run"
     }
   },
   "hostBar": {

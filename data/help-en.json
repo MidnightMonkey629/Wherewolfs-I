@@ -144,5 +144,60 @@
     "points": "No points - one winner.",
     "players": "2 captains · about 10 min",
     "tip": "Ships lie in straight lines - after a hit, try the squares next to it."
+  },
+  "kings": {
+    "goal": "The bar classic on one phone: draw a card and do what it says.",
+    "steps": [
+      "Put a cup in the middle of the table and pass the phone round.",
+      "Tap to draw a card. Every card has a rule: who loses, a rhyme round, a rule for the rest of the game…",
+      "Whoever draws the 4th King finishes the cup."
+    ],
+    "points": "No points. Losing means a sip, a shot or a forfeit: you choose before you start.",
+    "players": "2 or more · one phone",
+    "tip": "You can change the rule of every card on the settings screen."
+  },
+  "higherlower": {
+    "goal": "Keep the streak alive by guessing whether the next card is higher or lower.",
+    "steps": [
+      "The phone shows a card. The player whose turn it is taps Higher or Lower.",
+      "Right: pass the phone on, the streak grows.",
+      "Wrong: one sip for every card in the streak, and the streak starts over."
+    ],
+    "points": "No points. In shot or forfeit mode a wrong guess is one shot or one forfeit.",
+    "players": "1 or more · one phone",
+    "tip": "Ace is high, and the same value counts as right."
+  },
+  "quickdraw": {
+    "goal": "A reaction duel: tap first when the screen turns green.",
+    "steps": [
+      "Put the phone flat between two players. Each one gets the half closest to them.",
+      "Tap Start. The screen is red, and after a random wait it turns green.",
+      "The first one to tap their half wins. Tap while it is red and you lose on the spot."
+    ],
+    "points": "No points. The loser drinks, takes a shot or does a forfeit.",
+    "players": "2 at a time · one phone",
+    "tip": "Perfect for deciding who buys the next round."
+  },
+  "perfectten": {
+    "goal": "Stop the clock at exactly 10.00 seconds, without seeing the numbers.",
+    "steps": [
+      "Tap Start and count in your head. The numbers disappear after 3 seconds.",
+      "Tap Stop when you think 10 seconds have passed, then pass the phone on.",
+      "When everyone has had a go, the one furthest off loses."
+    ],
+    "points": "No points. Within 0.05 seconds counts as perfect: you pick someone who loses too.",
+    "players": "2 or more · one phone",
+    "tip": "Counting \"one-Mississippi\" helps more than you'd think."
+  },
+  "memory": {
+    "goal": "Remember the sequence of piste colours. It gets one colour longer every turn.",
+    "steps": [
+      "The phone plays a sequence of colours and sounds.",
+      "The player whose turn it is taps them back in the same order.",
+      "Right: one colour is added and the phone goes to the next player. Wrong: you lose and you're out."
+    ],
+    "points": "No points. The last one standing wins.",
+    "players": "1 or more · one phone",
+    "tip": "Playing alone? See how long a sequence you can remember."
   }
 }

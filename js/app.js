@@ -717,6 +717,7 @@ const GAME_CATEGORIES = [
   { id: "social", games: ["nhie", "ttal", "madlibs"] },
   { id: "spicy", games: ["spicynhie", "blame"] },
   { id: "strategy", games: ["werewolf", "battleship"] },
+  { id: "bar", games: ["kings", "higherlower", "quickdraw", "perfectten", "memory"] },
 ];
 
 function trailBoard(code) {
@@ -838,6 +839,11 @@ function markerSvg(color) {
     moon: '<svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="9" fill="#ffffff" opacity="0.9"/><circle cx="15.5" cy="9" r="8" fill="#241c3d"/></svg>',
     navy: '<svg viewBox="0 0 24 24"><path d="M12 3v15M8 7h8M5 13a7 7 0 0 0 14 0M5 13l-2 2M19 13l2 2" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9"/><circle cx="12" cy="4" r="1.6" fill="#ffffff"/></svg>',
     pink: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/><circle cx="12" cy="12" r="4" fill="#ffffff" opacity="0.9"/></svg>',
+    crown: '<svg viewBox="0 0 24 24"><path d="M3 8 L7 13 L12 5 L17 13 L21 8 L19 19 H5 Z" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/></svg>',
+    updown: '<svg viewBox="0 0 24 24"><path d="M8 20 V5 M4 9 L8 5 L12 9 M16 4 V19 M12 15 L16 19 L20 15" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/></svg>',
+    bolt: '<svg viewBox="0 0 24 24"><path d="M13 2 L4 14 H11 L10 22 L20 9 H13 Z" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/></svg>',
+    stopwatch: '<svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="8" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/><path d="M12 14 V9 M10 2 H14 M12 2 V6" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/></svg>',
+    quad: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/></svg>',
     gold: '<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="9" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/><path d="M12 13 L12 4 M12 13 L19.8 17.5 M12 13 L4.2 17.5" stroke="#ffffff" stroke-width="2" opacity="0.9"/><path d="M9.5 1.5 L14.5 1.5 L12 5 Z" fill="#ffffff"/></svg>',
     wine: '<svg viewBox="0 0 24 24"><rect x="10" y="4" width="4" height="10" rx="2" fill="#ffffff" opacity="0.9"/><circle cx="12" cy="18" r="2.2" fill="#ffffff" opacity="0.9"/></svg>',
   };
